@@ -1,0 +1,4 @@
+﻿$ npx tsc --noEmit
+(cwd=repo)
+
+EXIT=0

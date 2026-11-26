@@ -1,0 +1,6 @@
+﻿$ python -m pytest
+(cwd=backend, PYTHONPATH=.)  # pytest.ini addopts=-q
+...............................................                          [100%]
+47 passed in 1.67s
+
+EXIT=0
